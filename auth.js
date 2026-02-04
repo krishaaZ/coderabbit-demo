@@ -4,7 +4,7 @@ function login(user, password) {
     console.log("Welcome admin");
   }
 
-  // Potential crash if 'user' is null (No check)
+  // Potential crash if 'user' is null
   let nameLength = user.length;
 
   return true;
